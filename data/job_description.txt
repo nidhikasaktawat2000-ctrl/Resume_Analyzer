@@ -1,0 +1,9 @@
+We are hiring a Python Flask Developer to build and maintain web applications.
+
+Requirements:
+- Strong Python and Flask experience
+- Knowledge of SQL, PostgreSQL, and REST API development
+- Familiarity with Git, Docker, and Linux environments
+- Understanding of HTML, CSS, and JavaScript for frontend collaboration
+- Exposure to NLP and machine learning is a plus
+- Strong communication and problem solving skills
